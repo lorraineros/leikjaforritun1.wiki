@@ -6,8 +6,9 @@
 ### 3. Game objects eru hlutir sem hægt er að setja inn í scene-ið og hægt er að breyta hvernig þeir bregðast við með því að breyta og bæta við components.
 ### 5. Prefab er tilbúið game object sem er með tilbúin components sem þú getur sett inn í svæðið í leiknum. Gameobject er eins og autt blað sem þú getur sett components inní það. Bæði eru mjög svipuð en ekki alveg eins svör fyrir leikjaforritun
 ### 6. Tags er góð leið til að halda utan um líka game object í leiknum. Layers er oftast notað í rendering eða raycastingtil þess að afmarka hvaða hluti þessar aðgerðir eiga að ná til. En það er líka hægt að nota það eins og við gerum íþessu verkefni í collision detection.
-### 7. * Scene view veitir aðgang að senuni án þess að þurfa að hafa camera gameobject sem fylgir með. Notað til þess að búa til senur.
-* b) Game view sýnir það sem myndavél í senunni sér.
-* c) Project glugginn sýnir öll Asset í leiknum
-* d) Hierarchy sýnir núverandi senu og alla hlutina í henni.
-* e) Inspector Sýnir components og stillingar í game object.
+### 7. 
+* Scene view veitir aðgang að senuni án þess að þurfa að hafa camera gameobject sem fylgir með. Notað til þess að búa til senur.
+* Game view sýnir það sem myndavél í senunni sér.
+* Project glugginn sýnir öll Asset í leiknum
+* Hierarchy sýnir núverandi senu og alla hlutina í henni.
+* Inspector Sýnir components og stillingar í game object.
