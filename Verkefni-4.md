@@ -1,2 +1,2 @@
-* video coming soon...
+* video: https://youtu.be/bOtYc_aXd8k 
 * vef: https://lorraineros.itch.io/leikur4
